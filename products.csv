@@ -1,0 +1,9 @@
+ProductID,Product,Product Category,Supplier,Warehouse Location
+P101,Laptop,Electronics,Dell,Mumbai
+P102,Mobile,Electronics,Samsung,Pune
+P103,TV,Electronics,LG,Delhi
+P104,Chair,Furniture,IKEA,Bangalore
+P105,Table,Furniture,HomeCenter,Chennai
+P106,Sofa,Furniture,Pepperfry,Hyderabad
+P107,Printer,Office Supplies,HP,Mumbai
+P108,Stationery,Office Supplies,Classmate,Pune
